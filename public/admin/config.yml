@@ -106,6 +106,19 @@ collections:
                       - { label: "Violeta", value: "bg-indigo-600" }
                       - { label: "Blanco", value: "bg-stone-100" }
                       - { label: "Negro", value: "bg-stone-800" }
+              - label: "Equipo"
+                name: "team"
+                fields:
+                  - {label: Título, name: title, widget: string}
+                  - {label: Contenido, name: content, widget: string, required: false}
+                  - label: "Integrantes"
+                    name: "members"
+                    widget: "list"
+                    summary: '{{fields.name}}'
+                    fields:
+                      - {label: Nombre, name: name, widget: string}
+                      - {label: Cargo, name: role, widget: string, required: false}
+                      - {label: Foto, name: image, widget: image, hint: Formato vertical 4:5 recomendado}
               - label: "Contacto"
                 name: "contact"
                 fields:

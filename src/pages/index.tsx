@@ -10,6 +10,7 @@ import Stats from '@/components/Stats';
 import Services from '@/components/Services';
 import Quote from '@/components/Quote';
 import Contact from '@/components/Contact';
+import Team from '@/components/Team';
 
 import { attributes } from '@/content/index.md';
 
@@ -29,6 +30,13 @@ interface Section {
   items?: Array<Item>;
   stats?: Array<Stat>;
   services?: Array<Service>;
+  members?: Array<Member>;
+}
+
+interface Member {
+  name: string;
+  image: string;
+  role?: string;
 }
 
 interface Item {
@@ -147,6 +155,16 @@ export default function Home() {
                 bgColor={section.bgColor || "bg-stone-100"}
                 ctaText={section.ctaText || "Learn more"}
                 ctaLink={section.ctaLink || "#"}
+              />
+            );
+          case 'team':
+            return (
+              <Team
+                key={`${index}`}
+                id={section.id || ""}
+                title={section.title || ""}
+                content={section.content || ""}
+                members={section.members || []}
               />
             );
           case 'contact':

@@ -54,6 +54,13 @@ export default function Header({
                 Contact
               </a>
             </li>
+            <li
+              className={`uppercase md:text-xs tracking-widest font-medium ${isScrolled || isOpen ? 'text-stone-800' : 'text-white'} hover:opacity-70 transition duration-300 ease-in-out`}
+            >
+              <a href="#team">
+                Our Team
+              </a>
+            </li>
           </ul>
           <button className="flex items-center transition duration-300 ease-in-out hover:opacity-70 md:hidden" onClick={() => setIsOpen(!isOpen)}>
             <svg

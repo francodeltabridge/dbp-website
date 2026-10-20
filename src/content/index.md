@@ -94,6 +94,20 @@ sections:
     bgColor: bg-stone-100
     ctaText: Contact us
     ctaLink: contact
+  - type: team
+    id: team
+    title: Meet the team.
+    content: Years of combined experience in real estate debt and equity, working
+      side by side with investors and developers.
+    members:
+      - name: Martin Ametrano
+        image: /images/team/martin-ametrano.jpg
+      - name: Juan Besler
+        image: /images/team/juan-besler.jpg
+      - name: Colin Bowe
+        image: /images/team/colin-bowe.jpg
+      - name: Franco Pelaia
+        image: /images/team/franco-pelaia.jpg
   - type: contact
     title: Contact Us
     image: /images/contact.jpg
