@@ -52,6 +52,7 @@ const Stats = ({
                   <CountUp
                     start={inView ? 0 : 0}
                     end={inView ? Number(stat.number) : 0}
+                    decimals={String(stat.number).split(".")[1]?.length ?? 0}
                     duration={3}
                     delay={0.5}
                   />

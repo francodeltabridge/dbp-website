@@ -46,9 +46,10 @@ sections:
     title: By the numbers
     image: /images/stats.jpg
     stats:
-      - number: "100"
-        append: +
-        content: Deals Closed
+      - number: "1.1"
+        prepend: $
+        append: B+
+        content: Total Loan Volume
       - number: 40
         append: +
         content: Years of combined experience
