@@ -17,9 +17,9 @@ sections:
 
       Our expertise lies in providing tailored debt and equity financing structures that unlock value and drive growth. With a deep understanding of the real estate market and a proven track record of success, Delta Bridge Partners is your trusted partner in achieving financial objectives.
     ctaText: Learn more
-    ctaLink: mission-vission
+    ctaLink: mission-vision
   - type: list
-    id: mission-vission
+    id: mission-vision
     title: About Us
     bgColor: bg-stone-100
     content: Delta Bridge was founded on the principle of providing swift and
@@ -33,7 +33,7 @@ sections:
           estate investors, unlocking value through a combination of debt and
           equity financing strategies tailored to time-sensitive acquisitions
           and distressed asset scenarios.
-      - title: Vission statement
+      - title: Vision statement
         content: To become the industry leader in comprehensive real estate investment
           solutions, recognized for our unwavering commitment to speed,
           expertise, and client advocacy across the debt and equity spectrum.
